@@ -1,7 +1,22 @@
-import Image from "next/image";
 
 export default function Home() {
   return (
-   <div>changes by aditya</div>
+    <main className="hero">
+      <div className="hero-content">
+        <h1>
+          Unlimited movies,
+          <br />
+          shows and more.
+        </h1>
+
+        <p>
+          Watch anywhere. Cancel anytime.
+        </p>
+
+        <button>Get Started</button>
+      </div>
+      <div className="related">
+      </div>
+    </main>
   );
 }
